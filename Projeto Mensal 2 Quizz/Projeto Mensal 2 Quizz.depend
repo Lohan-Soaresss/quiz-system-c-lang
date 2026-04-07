@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1775600568 source:c:\users\andre\downloads\faculdade\estudos em casa\projeto mensal 2 quizz\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<locale.h>
+	<windows.h>
+
